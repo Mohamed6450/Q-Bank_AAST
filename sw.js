@@ -3,7 +3,7 @@
    (or the network takes over 6 s), the last cached copy opens instead.
    Explanation images in question_images/ are cached the first time they are viewed.
    Bump CACHE when the list of cached files changes. */
-const CACHE = "s2-qbank-v20";
+const CACHE = "s2-qbank-v27";
 const CORE = ["./", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", function (event) {
@@ -64,3 +64,4 @@ self.addEventListener("fetch", function (event) {
   }
   event.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req); }));
 });
+// batch3-gap-questions

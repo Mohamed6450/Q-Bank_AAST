@@ -6976,6 +6976,7 @@ html[data-theme="dark"] .qimg-toggle-btn { color: #38bdf8; }
 }
 html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
 .saq-case-vis-toggle:hover { background: rgba(14, 165, 233, 0.22); }
+.saq-case-vis-toggle:disabled { opacity: 0.6; cursor: not-allowed; background: transparent; }
 .saq-case-vis-body[hidden] { display: none !important; }
 .saq-case-vis-body .qimg-card { margin: 10px 0 2px; }
 
@@ -18887,6 +18888,7 @@ html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
             setQimgCardCollapsed(card, !autoShowVisualAids);
           });
           document.querySelectorAll(".saq-case-vis-wrap").forEach(function(wrap) {
+            if (wrap.classList.contains("is-locked")) return; // stays hidden until an answer is revealed
             const body = wrap.querySelector(".saq-case-vis-body");
             const btn = wrap.querySelector("[data-saq-vis-toggle]");
             if (body) body.hidden = !autoShowVisualAids;
@@ -19305,6 +19307,32 @@ html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
         return steps;
       }
 
+      // Case visual stays locked (hidden) until at least one answer of the case is revealed.
+      function saqCaseVisBtnText(unlocked, shown) {
+        if (!unlocked) return "\uD83D\uDD12 Shown after you reveal an answer";
+        return shown ? "Hide Case Visual" : "Show Case Visual";
+      }
+      function saqSyncCaseVis(cid) {
+        if (!saqCasesList) return;
+        const wrap = saqCasesList.querySelector('[data-saq-vis-wrap="' + cid + '"]');
+        if (!wrap) return;
+        const c = SAQ_BANK.find(function(x) { return x.id === cid; });
+        if (!c) return;
+        const unlocked = c.questions.some(function(q) { return Boolean(saqRevealed[saqQKey(cid, q.qnum)]); });
+        const body = wrap.querySelector("[data-saq-vis-body]");
+        const btn = wrap.querySelector("[data-saq-vis-toggle]");
+        const ov = saqRevealed[cid + "__vis"];
+        const autoVis = (typeof isAutoShowVisualAids === "function") ? isAutoShowVisualAids() : true;
+        const shown = unlocked && ((typeof ov === "boolean") ? ov : autoVis);
+        wrap.classList.toggle("is-locked", !unlocked);
+        if (body) body.hidden = !shown;
+        if (btn) {
+          btn.disabled = !unlocked;
+          btn.title = unlocked ? "" : "Reveal an answer first";
+          btn.textContent = saqCaseVisBtnText(unlocked, shown);
+        }
+      }
+
       function renderSaqCases() {
         if (!saqCasesList) return;
         const list = getFilteredSaqCases();
@@ -19373,11 +19401,13 @@ html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
           if (!lockedBySim && typeof explanationImageHtml === "function" && typeof QUESTION_IMAGE_META !== "undefined" && QUESTION_IMAGE_META[c.id]) {
             const autoVis = (typeof isAutoShowVisualAids === "function") ? isAutoShowVisualAids() : true;
             const visOverride = saqRevealed[c.id + "__vis"];
-            const caseVisShown = (typeof visOverride === "boolean") ? visOverride : (autoVis || allShown);
-            out += '<div class="saq-case-vis-wrap">' +
+            // No picture before answering: the case visual unlocks once any answer of this case is revealed.
+            const caseVisUnlocked = c.questions.some(function(q) { return Boolean(saqRevealed[saqQKey(c.id, q.qnum)]); });
+            const caseVisShown = caseVisUnlocked && ((typeof visOverride === "boolean") ? visOverride : (autoVis || allShown));
+            out += '<div class="saq-case-vis-wrap' + (caseVisUnlocked ? '' : ' is-locked') + '" data-saq-vis-wrap="' + saqEscape(c.id) + '">' +
               '<div class="saq-case-vis-bar">' +
                 '<span class="saq-case-vis-label">Case Clinical Visual Aid</span>' +
-                '<button type="button" class="saq-case-vis-toggle" data-saq-vis-toggle="' + saqEscape(c.id) + '">' + (caseVisShown ? 'Hide Case Visual' : 'Show Case Visual') + '</button>' +
+                '<button type="button" class="saq-case-vis-toggle" data-saq-vis-toggle="' + saqEscape(c.id) + '"' + (caseVisUnlocked ? '' : ' disabled="" title="Reveal an answer first"') + '>' + saqCaseVisBtnText(caseVisUnlocked, caseVisShown) + '</button>' +
               '</div>' +
               '<div class="saq-case-vis-body" data-saq-vis-body="' + saqEscape(c.id) + '"' + (caseVisShown ? '' : ' hidden=""') + '>' +
                 explanationImageHtml(c.id, { forceExpanded: true, hideTitleInOrig: true }) +
@@ -20019,6 +20049,7 @@ html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
             if (box) box.hidden = !saqRevealed[k];
             revBtn.classList.toggle("is-shown", Boolean(saqRevealed[k]));
             revBtn.textContent = saqRevealed[k] ? "Hide Correct Answer" : "Reveal Correct Answer";
+            saqSyncCaseVis(k.split("__q")[0]);
             return;
           }
           // 2. Clear single answer box
@@ -20072,6 +20103,7 @@ html[data-theme="dark"] .saq-case-vis-toggle { color: #38bdf8; }
           // 4b. Case-level Visual Aid toggle
           const visBtn = e.target.closest("[data-saq-vis-toggle]");
           if (visBtn) {
+            if (visBtn.disabled) return;
             const cid = visBtn.getAttribute("data-saq-vis-toggle");
             const vk = cid + "__vis";
             const body = saqCasesList.querySelector('[data-saq-vis-body="' + cid + '"]');

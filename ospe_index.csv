@@ -1,0 +1,91 @@
+OSPE_ID,Specialty,Modality,Lecture,Annotated_File,Blind_Original_File,Station_Label,Diagnosis
+OSPE-URO-01,Urology,CT / Angiography,L1 Urinary Tract Stones,SAQ-URO-01.jpg,SAQ-URO-01.jpg,Acute Flank Pain — Pelvic CT,Bilateral Distal Ureteric Calculi at VUJ
+OSPE-URO-02,Urology,X-Ray / Fluoroscopy,L1 Urinary Tract Stones,S2_G_005.jpg,S2_G_005.jpg,Recurrent Urinary Infection — Plain Radiograph,Left Complete Staghorn (Struvite) Renal Calculus
+OSPE-URO-03,Urology,X-Ray / Fluoroscopy,L1 Urinary Tract Stones,NEW-URO-04.jpg,NEW-URO-04.jpg,Bilateral Flank Ache — Plain Radiograph,Bilateral Radiopaque Renal and Ureteric Calculi
+OSPE-URO-04,Urology,Ultrasound / Echo,L1 Urinary Tract Stones,NEW-URO-06.jpg,NEW-URO-06.jpg,Flank Pain in Pregnancy — Renal Ultrasound,Hydronephrosis with Obstructive Pyonephrosis (Urosepsis)
+OSPE-URO-05,Urology,Clinical / Procedure,L1 Urinary Tract Stones,NEW-URO-07.jpg,OSPE-URO-05.jpg,Chronic Flank Pain — Operative Illustration,Percutaneous Nephrolithotomy (PCNL)
+OSPE-URO-06,Urology,Clinical / Procedure,L1 Urinary Tract Stones,NEW-URO-10.jpg,NEW-URO-10.jpg,Urological Drainage Device — Instrument Station,Double-J (JJ) Indwelling Ureteric Stent
+OSPE-URO-07,Urology,CT / Angiography,L2 Pediatric Urology,NEW-URO-11.jpg,NEW-URO-11.jpg,Incidental Abdominal Finding — Contrast CT,Horseshoe Kidney (Congenital Renal Fusion Anomaly)
+OSPE-URO-08,Urology,Ultrasound / Echo,L2 Pediatric Urology,SAQ-URO-02.jpg,SAQ-URO-02.jpg,Neonatal Weak Stream — Pelvic Ultrasound,Posterior Urethral Valves (PUV)
+OSPE-URO-09,Urology,Clinical / Procedure,L2 Pediatric Urology,SAQ-URO-09.jpg,SAQ-URO-09.jpg,Neonatal Genital Anomaly — Clinical Photograph,Hypospadias (Congenital Ventral Urethral Anomaly)
+OSPE-URO-10,Urology,Clinical / Procedure,L2 Pediatric Urology,S2-EXP-02-06.jpg,S2-EXP-02-06.jpg,Recurrent Pediatric UTI — Endoscopic View,Intravesical Ureterocele on Cystoscopy
+OSPE-URO-11,Urology,Clinical / Procedure,L2 Pediatric Urology,S2-EXP-24-14.jpg,S2-EXP-24-14.jpg,Pediatric Scrotal Emergency — Intraoperative View,Acute Testicular Torsion with Hemorrhagic Infarction
+OSPE-URO-12,Urology,X-Ray / Fluoroscopy,"L3 BPH, Prostate & Urethra",SAQ-URO-11.jpg,SAQ-URO-11.jpg,Post-Trauma Urinary Retention — Contrast Fluoroscopy,Posterior Urethral Stricture Following Pelvic Trauma
+OSPE-URO-13,Urology,Clinical / Procedure,"L3 BPH, Prostate & Urethra",NEW-URO-17.jpg,OSPE-URO-13.jpg,Refractory Urinary Retention — Endoscopic Illustration,Transurethral Resection of the Prostate (TURP)
+OSPE-URO-14,Urology,CT / Angiography,L4 Urological Oncology,SAQ-URO-04.jpg,SAQ-URO-04.jpg,Painless Visible Hematuria — Pelvic CT,Urothelial Bladder Carcinoma on CT Urography
+OSPE-URO-15,Urology,CT / Angiography,L4 Urological Oncology,SAQ-URO-05.jpg,SAQ-URO-05.jpg,Painless Hematuria — Abdominal Contrast CT,Left Upper-Pole Renal Cell Carcinoma (RCC)
+OSPE-CT-01,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L8 Pleural Disease & Pneumothorax,S2-EXP-08-12.jpg,S2-EXP-08-12.jpg,Acute Dyspnea — Chest Radiograph,Left-Sided Tension Pneumothorax
+OSPE-CT-02,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L5 Chest Trauma,S2_M05_09.jpg,S2_M05_09.jpg,Blunt Chest Trauma — Chest Radiograph,Massive Left Traumatic Hemothorax
+OSPE-CT-03,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L5 Chest Trauma,S2-EXP-05-14.jpg,S2-EXP-05-14.jpg,Thoracoabdominal Crash — Erect Chest Radiograph,Traumatic Left Diaphragmatic Rupture
+OSPE-CT-04,Cardiothoracic Surgery,CT / Angiography,L5 Chest Trauma,NEW-CT-02.jpg,NEW-CT-02.jpg,Steering-Wheel Impact — Chest CT,Flail Chest with Underlying Pulmonary Contusion
+OSPE-CT-05,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L5 Chest Trauma,SAQ-CT-02.jpg,OSPE-CT-05.jpg,Post-Emesis Chest Pain — Chest Radiograph,Pneumomediastinum Secondary to Boerhaave Esophageal Perforation
+OSPE-CT-06,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L6 Esophageal Disorders,S2-EXP-06-03.jpg,S2-EXP-06-03.jpg,Progressive Dysphagia — Contrast Esophagram,Primary Esophageal Achalasia
+OSPE-CT-07,Cardiothoracic Surgery,X-Ray / Fluoroscopy,L6 Esophageal Disorders,SAQ-CT-08.jpg,OSPE-CT-07.jpg,Solid-Food Dysphagia — Contrast Swallow,Malignant Esophageal Carcinoma (Apple-Core Stricture)
+OSPE-CT-08,Cardiothoracic Surgery,CT / Angiography,L10 Lung Cancer & Pulmonary Infections,NEW-CT-16.jpg,NEW-CT-16.jpg,Chronic Purulent Sputum — Chest CT,Bilateral Cystic and Cylindrical Bronchiectasis
+OSPE-CT-09,Cardiothoracic Surgery,CT / Angiography,L7 Mediastinal Masses,S2-EXP-07-07.jpg,S2-EXP-07-07.jpg,Fatigable Ptosis — Contrast Chest CT,Invasive Anterior Mediastinal Thymoma (Stage IV)
+OSPE-CT-10,Cardiothoracic Surgery,CT / Angiography,L7 Mediastinal Masses,NEW-CT-07.jpg,NEW-CT-07.jpg,Facial Swelling — Contrast Chest CT,Superior Vena Cava Obstruction (SVC Syndrome)
+OSPE-CT-11,Cardiothoracic Surgery,CT / Angiography,L8 Pleural Disease & Pneumothorax,NEW-CT-09.jpg,NEW-CT-09.jpg,Persistent Post-Pneumonia Fever — Chest CT,Right-Sided Pleural Empyema (Split Pleura Sign)
+OSPE-CT-12,Cardiothoracic Surgery,CT / Angiography,L8 Pleural Disease & Pneumothorax,S2-EXP-08-22.jpg,S2-EXP-08-22.jpg,Progressive Dyspnea — Contrast Chest CT,Malignant Pleural Mesothelioma
+OSPE-CT-13,Cardiothoracic Surgery,CT / Angiography,L9 Cardiac & Aortic Surgery,SAQ-CT-04.jpg,SAQ-CT-04.jpg,Tearing Chest Pain — CT Angiography,Stanford Type A (DeBakey I) Aortic Dissection
+OSPE-CT-14,Cardiothoracic Surgery,Ultrasound / Echo,L9 Cardiac & Aortic Surgery,S2_L09_23.jpg,S2_L09_23.jpg,Positional Syncope — Transthoracic Echocardiogram,Left Atrial Myxoma
+OSPE-CT-15,Cardiothoracic Surgery,CT / Angiography,L10 Lung Cancer & Pulmonary Infections,S2-EXP-10-14.jpg,S2-EXP-10-14.jpg,Foul Sputum — Chest Imaging,Primary Pyogenic Lung Abscess
+OSPE-NS-01,Neurosurgery,CT / Angiography,L17 Head Trauma,S2-EXP-17-11.jpg,S2-EXP-17-11.jpg,Head Injury Deterioration — Brain CT,Acute Right Epidural (Extradural) Hematoma
+OSPE-NS-02,Neurosurgery,CT / Angiography,L17 Head Trauma,SAQ-NS-14.jpg,SAQ-NS-14.jpg,Post-Fall Coma — Brain CT,Acute Left Subdural Hematoma
+OSPE-NS-03,Neurosurgery,CT / Angiography,L12 Cerebrovascular Neurosurgery,SAQ-NS-02.jpg,SAQ-NS-02.jpg,Thunderclap Headache — Brain CT,Aneurysmal Subarachnoid Hemorrhage with Acute Hydrocephalus
+OSPE-NS-04,Neurosurgery,CT / Angiography,L12 Cerebrovascular Neurosurgery,NEW-NS-04.jpg,NEW-NS-04.jpg,Acute Hemiplegia — Brain CT,Left Middle Cerebral Artery Territory Ischemic Stroke
+OSPE-NS-05,Neurosurgery,MRI / Nuclear,L13 Brain Tumors,S2-EXP-13-07.jpg,S2-EXP-13-07.jpg,New Seizures in Smoker — MRI,Multiple Cerebral Parenchymal Metastases
+OSPE-NS-06,Neurosurgery,MRI / Nuclear,L13 Brain Tumors,NEW-NS-06.jpg,NEW-NS-06.jpg,Progressive Behavioral Change — Brain MRI,Right Frontal Glioblastoma (WHO Grade 4)
+OSPE-NS-07,Neurosurgery,MRI / Nuclear,L13 Brain Tumors,NEW-NS-07.jpg,NEW-NS-07.jpg,Chronic Occipital Headache — Brain MRI,Extra-Axial Convexity Meningioma (Posterior Fossa)
+OSPE-NS-08,Neurosurgery,MRI / Nuclear,L13 Brain Tumors,NEW-NS-08.jpg,NEW-NS-08.jpg,Unilateral Hearing Loss — Brain MRI,Right Vestibular Schwannoma (Cerebellopontine Angle Tumor)
+OSPE-NS-09,Neurosurgery,MRI / Nuclear,L13 Brain Tumors,S2-EXP-13-14.jpg,S2-EXP-13-14.jpg,Bitemporal Visual Loss — Brain MRI,Pituitary Macroadenoma with Optic Chiasm Compression
+OSPE-NS-10,Neurosurgery,MRI / Nuclear,L11 Degenerative Spine & Disc Disease,S2-G11-09.jpg,S2-G11-09.jpg,Acute Sciatica — Lumbar MRI,L5–S1 Posterior Intervertebral Disc Herniation
+OSPE-NS-11,Neurosurgery,MRI / Nuclear,L11 Degenerative Spine & Disc Disease,NEW-NS-02.jpg,NEW-NS-02.jpg,Progressive Gait Clumsiness — Cervical MRI,Severe Cervical Spondylotic Myelopathy (C6–C7)
+OSPE-NS-12,Neurosurgery,MRI / Nuclear,L15 Spinal Trauma & Tumors,NEW-NS-11.jpg,NEW-NS-11.jpg,Thoracic Paraparesis — Spine MRI,Thoracic Metastatic Spinal Cord Compression (MSCC)
+OSPE-NS-13,Neurosurgery,CT / Angiography,L15 Spinal Trauma & Tumors,NEW-NS-10.jpg,NEW-NS-10.jpg,Diving Neck Injury — Cervical CT,Jefferson (C1 Atlas) Ring Burst Fracture
+OSPE-NS-14,Neurosurgery,MRI / Nuclear,L16 Pediatric Neurosurgery & Hydrocephalus,S2-EXP-16-15.jpg,S2-EXP-16-15.jpg,Pediatric Raised ICP — MRI,Aqueductal Stenosis with Triventricular Obstructive Hydrocephalus
+OSPE-NS-15,Neurosurgery,Clinical / Procedure,L14 Peripheral Nerve Injuries,S2-EXP-14-03.jpg,S2-EXP-14-03.jpg,Post-Fracture Hand Weakness — Clinical Sign,Left Radial Nerve Palsy (Spiral Groove)
+OSPE-VS-01,Vascular Surgery,CT / Angiography,"L21 Aneurysms, Carotid & Peripheral Artery Disease",SAQ-VS-03.jpg,SAQ-VS-03.jpg,Abdominal Pain & Collapse — Abdominal CT,Ruptured Infrarenal Abdominal Aortic Aneurysm
+OSPE-VS-02,Vascular Surgery,CT / Angiography,"L21 Aneurysms, Carotid & Peripheral Artery Disease",S2-GAP-21-03.jpg,S2-GAP-21-03.jpg,Buttock Claudication & Impotence — Aortogram,Aortoiliac Occlusive Disease (Leriche Syndrome)
+OSPE-VS-03,Vascular Surgery,CT / Angiography,"L21 Aneurysms, Carotid & Peripheral Artery Disease",NEW-VS-05.jpg,NEW-VS-05.jpg,Transient Monocular Blindness — Neck CTA,Symptomatic High-Grade Internal Carotid Artery Stenosis
+OSPE-VS-04,Vascular Surgery,CT / Angiography,L18 Venous Disease & VTE,NEW-VS-01.jpg,NEW-VS-01.jpg,Acute Dyspnea & Shock — Chest CT,Massive Saddle Pulmonary Embolism
+OSPE-VS-05,Vascular Surgery,Ultrasound / Echo,L18 Venous Disease & VTE,SAQ-VS-01-Q3.jpg,SAQ-VS-01-Q3.jpg,Unilateral Swollen Calf — Venous Ultrasound,Proximal Lower-Limb Deep Vein Thrombosis
+OSPE-VS-06,Vascular Surgery,Ultrasound / Echo,L19 Acute Limb Ischemia & Vascular Trauma,NEW-VS-03.jpg,NEW-VS-03.jpg,Pulsatile Groin Mass — Doppler Ultrasound,Iatrogenic Femoral Artery Pseudoaneurysm
+OSPE-VS-07,Vascular Surgery,CT / Angiography,L19 Acute Limb Ischemia & Vascular Trauma,NEW-VS-04.jpg,NEW-VS-04.jpg,Sudden Cold Painful Leg — Angiogram,Acute Embolic Femoral Artery Occlusion
+OSPE-VS-08,Vascular Surgery,Clinical / Procedure,L19 Acute Limb Ischemia & Vascular Trauma,S2_L19_06.jpg,S2_L19_06.jpg,Acute Cold Limb — Operative Diagram,Fogarty Balloon Catheter Arterial Embolectomy
+OSPE-VS-09,Vascular Surgery,Clinical / Procedure,L19 Acute Limb Ischemia & Vascular Trauma,S2-EXP-19-23.jpg,S2-EXP-19-23.jpg,Tense Painful Leg — Operative Photo,Four-Compartment Lower-Leg Fasciotomy
+OSPE-VS-10,Vascular Surgery,Clinical / Procedure,L18 Venous Disease & VTE,S2_L18_07.jpg,S2_L18_07.jpg,Massive Cyanotic Swollen Leg — Clinical Photo,Phlegmasia Cerulea Dolens (Iliofemoral DVT)
+OSPE-VS-11,Vascular Surgery,Clinical / Procedure,L18 Venous Disease & VTE,NEW-VS-09.jpg,NEW-VS-09.jpg,Prominent Medial Calf Veins — Clinical Photo,Primary Lower-Limb Varicose Veins (CEAP C2)
+OSPE-VS-12,Vascular Surgery,Clinical / Procedure,L20 Leg Ulcers & Diabetic Foot,S2_L20_07.jpg,S2_L20_07.jpg,Medial Ankle Chronic Ulcer — Clinical Photo,Active Venous Leg Ulcer (CEAP C6)
+OSPE-VS-13,Vascular Surgery,Clinical / Procedure,L20 Leg Ulcers & Diabetic Foot,NEW-VS-10.jpg,NEW-VS-10.jpg,Painless Plantar Foot Ulcer — Clinical Photo,Neuropathic Diabetic Foot Ulcer
+OSPE-VS-14,Vascular Surgery,Clinical / Procedure,"L21 Aneurysms, Carotid & Peripheral Artery Disease",S2-EXP-21-23.jpg,S2-EXP-21-23.jpg,Blackened Painful Forefoot — Clinical Photo,Dry Ischemic Forefoot Gangrene (CLTI)
+OSPE-VS-15,Vascular Surgery,CT / Angiography,"L21 Aneurysms, Carotid & Peripheral Artery Disease",S2_M21_07.jpg,S2_M21_07.jpg,Young Refractory Hypertension — Renal Angiogram,Renal Artery Fibromuscular Dysplasia
+OSPE-PS-01,Pediatric Surgery,X-Ray / Fluoroscopy,L25 Neonatal Respiratory Distress & Pediatric Tumors,S2-EXP-25-02.jpg,S2-EXP-25-02.jpg,Neonatal Frothing & Choking — Chest X-Ray,Esophageal Atresia with Distal Tracheoesophageal Fistula
+OSPE-PS-02,Pediatric Surgery,X-Ray / Fluoroscopy,L25 Neonatal Respiratory Distress & Pediatric Tumors,S2-EXP-25-11.jpg,S2-EXP-25-11.jpg,Neonatal Respiratory Distress — Chest Radiograph,Left Congenital Diaphragmatic Hernia (Bochdalek)
+OSPE-PS-03,Pediatric Surgery,X-Ray / Fluoroscopy,L23 Upper GI Obstruction & Neonatal Vomiting,S2-EXP-23-09.jpg,OSPE-PS-03.jpg,Bilious Neonatal Vomiting — Abdominal Radiograph,Congenital Duodenal Atresia (Double-Bubble Sign)
+OSPE-PS-04,Pediatric Surgery,X-Ray / Fluoroscopy,L23 Upper GI Obstruction & Neonatal Vomiting,S2-EXP-23-15.jpg,S2-EXP-23-15.jpg,Acute Neonatal Bilious Emesis — Contrast Study,Intestinal Malrotation with Midgut Volvulus
+OSPE-PS-05,Pediatric Surgery,Ultrasound / Echo,L23 Upper GI Obstruction & Neonatal Vomiting,S2-EXP-23-02.jpg,S2-EXP-23-02.jpg,Projectile Infantile Vomiting — Abdominal Ultrasound,Infantile Hypertrophic Pyloric Stenosis (IHPS)
+OSPE-PS-06,Pediatric Surgery,X-Ray / Fluoroscopy,L23 Upper GI Obstruction & Neonatal Vomiting,S2-EXP-23-22.jpg,S2-EXP-23-22.jpg,Neonatal Distention at Birth — Contrast Enema,Meconium Ileus (Unused Microcolon)
+OSPE-PS-07,Pediatric Surgery,X-Ray / Fluoroscopy,L22 Hirschsprung Disease & Anorectal Malformations,S2-EXP-22-07.jpg,OSPE-PS-07.jpg,Delayed Meconium Passage — Contrast Enema,Hirschsprung Disease (Congenital Aganglionic Megacolon)
+OSPE-PS-08,Pediatric Surgery,CT / Angiography,L25 Neonatal Respiratory Distress & Pediatric Tumors,S2-EXP-25-24.jpg,S2-EXP-25-24.jpg,Pediatric Retroperitoneal Mass — Abdominal CT,Retroperitoneal Neuroblastoma Encasing Major Vessels
+OSPE-PS-09,Pediatric Surgery,X-Ray / Fluoroscopy,L22 Hirschsprung Disease & Anorectal Malformations,S2-EXP-22-30.jpg,OSPE-PS-09.jpg,Absent Anal Opening — Contrast Fluoroscopy,High Anorectal Malformation with Rectourethral Fistula
+OSPE-PS-10,Pediatric Surgery,Ultrasound / Echo,"L24 Pediatric Hernias, Abdominal Wall & Intussusception",S2-EXP-24-27.jpg,S2-EXP-24-27.jpg,Paroxysmal Infantile Colic — Abdominal Ultrasound,Ileocolic Intussusception (Ultrasound Target Sign)
+OSPE-PS-11,Pediatric Surgery,X-Ray / Fluoroscopy,"L24 Pediatric Hernias, Abdominal Wall & Intussusception",MRCS-S2B-18.jpg,MRCS-S2B-18.jpg,Paroxysmal Infant Colic — Fluoroscopic Study,Pneumatic Enema Reduction of Intussusception
+OSPE-PS-12,Pediatric Surgery,MRI / Nuclear,"L24 Pediatric Hernias, Abdominal Wall & Intussusception",NEW-PS-02.jpg,NEW-PS-02.jpg,Painless Pediatric Hematochezia — Nuclear Scintigraphy,Meckel's Diverticulum on Tc-99m Scintigraphy
+OSPE-PS-13,Pediatric Surgery,Clinical / Procedure,"L24 Pediatric Hernias, Abdominal Wall & Intussusception",MRCS-S2D-18.jpg,MRCS-S2D-18.jpg,Neonatal Eviscerated Bowel — Clinical Photograph,Gastroschisis (Paraumbilical Anterior Abdominal Wall Defect)
+OSPE-PS-14,Pediatric Surgery,Clinical / Procedure,"L24 Pediatric Hernias, Abdominal Wall & Intussusception",MRCS-S2D-19.jpg,OSPE-PS-14.jpg,Midline Sac-Covered Defect — Clinical Photograph,Giant Omphalocele (Exomphalos) with Intact Sac
+OSPE-PS-15,Pediatric Surgery,CT / Angiography,L25 Neonatal Respiratory Distress & Pediatric Tumors,S2-EXP-04-18.jpg,S2-EXP-04-18.jpg,Painless Pediatric Flank Mass — Abdominal CT,Wilms' Tumor (Nephroblastoma) of Left Kidney
+OSPE-PL-01,Plastic Surgery & Burns,Clinical / Procedure,L27 Burns Management,MRCS-S2B-26.jpg,MRCS-S2B-26.jpg,Circumferential Thermal Injury — Surgical Planning,Escharotomy for Circumferential Full-Thickness Burns
+OSPE-PL-02,Plastic Surgery & Burns,Clinical / Procedure,L27 Burns Management,NEW-PL-03.jpg,NEW-PL-03.jpg,Enclosed-Space Facial Burn — Clinical Photo,Facial Burn with Inhalational Airway Injury
+OSPE-PL-03,Plastic Surgery & Burns,Clinical / Procedure,L27 Burns Management,S2_L27_01.jpg,S2_L27_01.jpg,Acute Dorsal Hand Scald — Clinical Photo,Superficial Partial-Thickness (Second-Degree) Burn
+OSPE-PL-04,Plastic Surgery & Burns,Clinical / Procedure,"L26 Reconstructive Surgery, Grafts & Flaps",NEW-PL-04.jpg,NEW-PL-04.jpg,Lower-Limb Wound Coverage — Clinical Photo,Meshed Split-Thickness Skin Graft (STSG)
+OSPE-PL-05,Plastic Surgery & Burns,Clinical / Procedure,L27 Burns Management,S2-GAP-27-02.jpg,S2-GAP-27-02.jpg,Post-Burn Catheter Drainage — Clinical Photo,Myoglobinuria Secondary to High-Voltage Electrical Burn
+OSPE-PL-06,Plastic Surgery & Burns,Clinical / Procedure,"L26 Reconstructive Surgery, Grafts & Flaps",NEW-B2-02.jpg,OSPE-PL-06.jpg,Axillary Scar Contracture — Surgical Diagram,Z-Plasty Release of Axillary Burn Contracture
+OSPE-PL-07,Plastic Surgery & Burns,Clinical / Procedure,L27 Burns Management,SAQ-PL-03-Q3.jpg,SAQ-PL-03-Q3.jpg,Tense Forearm Swelling — Surgical Diagram,Volar Forearm Fasciotomy and Carpal Tunnel Release
+OSPE-PL-08,Plastic Surgery & Burns,Clinical / Procedure,"L26 Reconstructive Surgery, Grafts & Flaps",NEW-PL-07.jpg,NEW-PL-07.jpg,Abdominal Surgical Scar — Clinical Photo,Post-Surgical Keloid Scar
+OSPE-PL-09,Plastic Surgery & Burns,Clinical / Procedure,"L26 Reconstructive Surgery, Grafts & Flaps",SAQ-PL-07.jpg,SAQ-PL-07.jpg,Congenital Midfacial Anomaly — Clinical Photo,Unilateral Complete Cleft Lip and Palate
+OSPE-PL-10,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2-EXP-28-08.jpg,S2-EXP-28-08.jpg,Slow-Growing Facial Nodule — Clinical Photo,Nodular Basal Cell Carcinoma (Rodent Ulcer)
+OSPE-PL-11,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2-G28-09.jpg,S2-G28-09.jpg,Lower Lip Exophytic Lesion — Clinical Photo,Cutaneous Squamous Cell Carcinoma of Lower Lip
+OSPE-PL-12,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2-EXP-20-11.jpg,S2-EXP-20-11.jpg,Chronic Scar Ulcer — Clinical Photo,Marjolin's Ulcer (Scar-Related Squamous Cell Carcinoma)
+OSPE-PL-13,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2_L28_13.jpg,S2_L28_13.jpg,Changing Pigmented Lesion — Clinical Photo,Superficial Spreading Malignant Melanoma
+OSPE-PL-14,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2-EXP-28-12.jpg,S2-EXP-28-12.jpg,Pigmented Nail Band — Clinical Photo,Subungual Acral Lentiginous Melanoma
+OSPE-PL-15,Plastic Surgery & Burns,Clinical / Procedure,L28 Skin Tumors & Melanoma,S2-EXP-28-03.jpg,S2-EXP-28-03.jpg,Rapidly Growing Nodule — Clinical Photo,Keratoacanthoma (Crateriform Squamous Lesion)
